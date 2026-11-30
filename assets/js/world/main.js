@@ -1968,6 +1968,7 @@ async function start() {
   }
   function lookThroughScope() {
     if (!scopeSpot || state !== 'walk') return;
+    sky.moon.userData.sharpen(); // made after the reveal; now, if it isn't yet
     leaving = false;
     input.clear();
     player.stop();
@@ -3036,6 +3037,7 @@ async function start() {
     window.__world.physics = physics;
   }).catch((e) => console.warn('physics', e)), 1200);
   whenIdle(() => sky.earth.userData.sharpen(), 4000); // Earth at full size, for the telescope
+  whenIdle(() => sky.moon.userData.sharpen(), 6000); // the moon too, made a few rows between frames
 
   // Everyone else here right now, as fireflies (Supabase Realtime presence).
   fireflies = createFireflies(scene, DB);
