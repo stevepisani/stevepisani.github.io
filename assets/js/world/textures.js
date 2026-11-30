@@ -263,53 +263,73 @@ export function tikiFace(base) {
 
 /** The moon's surface, equirectangular: albedo (highlands, dark maria, bright-rimmed craters with
  *  rays) and a matching height map for bump. Craters are stretched toward the poles so they stay
- *  round on the sphere. */
-export function moonMaps() {
-  const W = 1024, H = 512;
+ *  round on the sphere. `W` wide (2:1); the same moon at any size. Drawn a few rows at a time, so a
+ *  big one can be made between frames (`moonMapsSoon`); `moonMaps` makes it at once. */
+function* drawMoon(W) {
+  const H = W / 2, k = W / 1024;
   const [c, g] = canvas(W, H), [ch, gh] = canvas(W, H);
   const n = periodicNoise(21);
   const img = g.createImageData(W, H), himg = gh.createImageData(W, H);
   const hi = new THREE.Color(PALETTE.lunar), lo = new THREE.Color(PALETTE.mare), col = new THREE.Color();
-  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-    let v = 0, amp = 0.5;
-    for (let o = 0, f = 3; o < 5; o++, f *= 2, amp *= 0.5) v += amp * n((x / W) * f, (y / H) * f * 0.5, f);
-    const sea = Math.min(1, Math.max(0, (v - 0.52) * 7));      // dark lava seas
-    const grit = n(x * 0.6, y * 0.6, W * 0.6);
-    col.copy(hi).lerp(lo, sea * 0.85).multiplyScalar(0.86 + grit * 0.22);
-    const i = (y * W + x) * 4;
-    img.data[i] = col.r * 255; img.data[i + 1] = col.g * 255; img.data[i + 2] = col.b * 255; img.data[i + 3] = 255;
-    const h = (0.55 - sea * 0.15 + grit * 0.015) * 255; // no fine grit in the relief: it aliases
-    himg.data[i] = himg.data[i + 1] = himg.data[i + 2] = h; himg.data[i + 3] = 255;
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W; x++) {
+      let v = 0, amp = 0.5;
+      for (let o = 0, f = 3; o < 5; o++, f *= 2, amp *= 0.5) v += amp * n((x / W) * f, (y / H) * f * 0.5, f);
+      const sea = Math.min(1, Math.max(0, (v - 0.52) * 7));      // dark lava seas
+      const grit = n(x * 0.6 / k, y * 0.6 / k, W * 0.6 / k);
+      col.copy(hi).lerp(lo, sea * 0.85).multiplyScalar(0.86 + grit * 0.22);
+      const i = (y * W + x) * 4;
+      img.data[i] = col.r * 255; img.data[i + 1] = col.g * 255; img.data[i + 2] = col.b * 255; img.data[i + 3] = 255;
+      const h = (0.55 - sea * 0.15 + grit * 0.015) * 255; // no fine grit in the relief: it aliases
+      himg.data[i] = himg.data[i + 1] = himg.data[i + 2] = h; himg.data[i + 3] = 255;
+    }
+    if (y % 16 === 15) yield;
   }
   g.putImageData(img, 0, 0);
   gh.putImageData(himg, 0, 0);
   let seed = 9;
   const rand = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
-  for (let k = 0; k < 300; k++) {
+  for (let j = 0; j < 300; j++) {
     const y = H * (0.08 + rand() * 0.84), lat = (y / H - 0.5) * Math.PI;
-    const r = 2 + Math.pow(rand(), 3.2) * 34, stretch = 1 / Math.max(0.25, Math.cos(lat));
+    const r = (2 + Math.pow(rand(), 3.2) * 34) * k, stretch = 1 / Math.max(0.25, Math.cos(lat));
     const x = rand() * W;
     for (const xx of [x, x - W, x + W]) {
       // rays from the big young ones
-      if (r > 22) {
-        g.strokeStyle = 'rgba(255,255,255,.08)'; g.lineWidth = 2;
-        for (let j = 0; j < 14; j++) { const a = rand() * 6.28, L = r * (2 + rand() * 3); g.beginPath(); g.moveTo(xx, y); g.lineTo(xx + Math.cos(a) * L * stretch, y + Math.sin(a) * L); g.stroke(); }
+      if (r > 22 * k) {
+        g.strokeStyle = 'rgba(255,255,255,.08)'; g.lineWidth = 2 * k;
+        for (let m = 0; m < 14; m++) { const a = rand() * 6.28, L = r * (2 + rand() * 3); g.beginPath(); g.moveTo(xx, y); g.lineTo(xx + Math.cos(a) * L * stretch, y + Math.sin(a) * L); g.stroke(); }
       }
       // a soft bowl with a raised rim: shading from the bump does the work, as on the real moon
       const bowl = (ctx, stops) => {
         ctx.save(); ctx.translate(xx, y); ctx.scale(stretch, 1);
         const gr = ctx.createRadialGradient(0, 0, 0, 0, 0, r * 1.25);
-        for (const [k, col] of stops) gr.addColorStop(k, col);
+        for (const [s, col] of stops) gr.addColorStop(s, col);
         ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(0, 0, r * 1.25, 0, 7); ctx.fill(); ctx.restore();
       };
       bowl(gh, [[0, 'rgba(0,0,0,.45)'], [0.6, 'rgba(0,0,0,.3)'], [0.78, 'rgba(255,255,255,.35)'], [0.86, 'rgba(255,255,255,.2)'], [1, 'rgba(255,255,255,0)']]);
       bowl(g, [[0, 'rgba(60,56,52,.10)'], [0.7, 'rgba(60,56,52,.06)'], [0.8, 'rgba(255,250,240,.07)'], [1, 'rgba(255,250,240,0)']]);
     }
+    if (j % 50 === 49) yield;
   }
   const map = texture(c);
   const height = new THREE.CanvasTexture(ch);
   height.colorSpace = THREE.NoColorSpace;
   return { map, height };
+}
+
+export function moonMaps(W = 1024) {
+  const it = drawMoon(W);
+  for (;;) { const r = it.next(); if (r.done) return r.value; }
+}
+
+/** The same, made a few rows per gap between frames, so a big moon never holds up the planet. */
+export async function moonMapsSoon(W = 1024) {
+  const it = drawMoon(W);
+  for (;;) {
+    const r = it.next();
+    if (r.done) return r.value;
+    await new Promise((ok) => setTimeout(ok, 0));
+  }
 }
 
 /** Soft round glow for nebulae, stars, and flame halos. */

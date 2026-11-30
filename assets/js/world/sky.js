@@ -245,8 +245,11 @@ export function buildSky({ quality }) {
   // moves night to night: up ahead as you land for part of the month, over the far side of the
   // planet (where the campfire is) for the rest. Craters and dark seas, lit with a moon's flat,
   // bright-to-the-edge look (Lommel-Seeliger), and Earth's shine faintly lighting its dark side.
+  let moonMesh;
   {
-    const { map, height } = T.moonMaps();
+    // small first (it's a few pixels across in the sky, and the big one is a second of work on a
+    // phone); the full one is made between frames after the reveal, for the telescope (`sharpen`)
+    const { map, height } = T.moonMaps(256);
     const tonight = window.moonTonight ? window.moonTonight() : { phase: 0.18 };
     const orbit = ecliptic.clone().applyAxisAngle(GIANT_DIR, THREE.MathUtils.degToRad(5));
     const MOON_DIR = sunDir.clone().projectOnPlane(orbit).normalize().applyAxisAngle(orbit, -tonight.phase * Math.PI * 2);
@@ -276,7 +279,14 @@ export function buildSky({ quality }) {
     moon.position.copy(MOON_DIR).multiplyScalar(300);
     bodies.moon = { dir: MOON_DIR.clone(), across: 2 * Math.atan(14 / 300), dist: 300 };
     moon.rotation.y = 2.2;
+    let sharp = null; // once: after the reveal, or sooner if someone heads for the telescope
+    moon.userData.sharpen = () => (sharp ||= T.moonMapsSoon(1024).then((big) => {
+      const u = moon.material.uniforms;
+      u.map.value.dispose(); u.height.value.dispose();
+      u.map.value = big.map; u.height.value = big.height;
+    }));
     group.add(moon);
+    moonMesh = moon;
   }
 
   // Shooting stars: a two-point line, bright head fading to a clear tail.
@@ -310,6 +320,7 @@ export function buildSky({ quality }) {
     sunDir,
     bodies,
     earth,
+    moon: moonMesh,
     /** A launch from (lat, lon) on Earth, now: the spark climbs away over about ten seconds. */
     liftoff(lat, lon) {
       earthPoint(lat, lon, up.at);

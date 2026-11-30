@@ -246,6 +246,11 @@ PRO-2293. No new paid generation is part of this change.
 
 ## Done lately
 
+- Nov 2026: the first visit, quicker to build. On a phone with a good connection the build, not
+  the download, is most of the wait, and a third of it was drawing the moon's craters at full
+  size. Now the moon is drawn small for the sky and in full after the planet appears (or as soon
+  as someone heads for the telescope). On a 4G phone (9 Mbps, a 4× slower CPU) the planet is
+  ready to draw at 4.0 s instead of 5.5 s. Not tested on a real phone.
 - Nov 2026: a third faster pass. On a slow phone (1.6 Mbps, 150 ms, a 4× slower CPU) the 3D
   script used to share the connection with the models and arrive last, at 7 s; now the models
   and the Earth are asked for only once the script is in, so it arrives at 3.7 s and builds the
