@@ -1,6 +1,29 @@
 {
   "listening": [
     {
+      "asin": "B002UZLEFS",
+      "title": "Alexander Hamilton",
+      "subtitle": null,
+      "authors": [
+        "Ron Chernow"
+      ],
+      "narrators": [
+        "Scott Brick"
+      ],
+      "series": null,
+      "seq": null,
+      "genre": "Biographies & Memoirs",
+      "minutes": 2158,
+      "released": "2004-12-26",
+      "cover": "https://m.media-amazon.com/images/I/41CPS3JoO6L._SL500_.jpg",
+      "sample": "https://samples.audible.com/bk/peng/000340/bk_peng_000340_sample.mp3",
+      "finished": false,
+      "finished_on": null,
+      "percent": 91,
+      "added": "2025-06-09",
+      "last_heard": "2026-11-30"
+    },
+    {
       "asin": "B07HPCM856",
       "title": "The New Father: A Dad's Guide to the First Year (New Father Series)",
       "subtitle": null,
@@ -45,29 +68,6 @@
       "percent": 85,
       "added": "2022-03-19",
       "last_heard": "2022-06-30"
-    },
-    {
-      "asin": "B002UZLEFS",
-      "title": "Alexander Hamilton",
-      "subtitle": null,
-      "authors": [
-        "Ron Chernow"
-      ],
-      "narrators": [
-        "Scott Brick"
-      ],
-      "series": null,
-      "seq": null,
-      "genre": "Biographies & Memoirs",
-      "minutes": 2158,
-      "released": "2004-12-26",
-      "cover": "https://m.media-amazon.com/images/I/41CPS3JoO6L._SL500_.jpg",
-      "sample": "https://samples.audible.com/bk/peng/000340/bk_peng_000340_sample.mp3",
-      "finished": false,
-      "finished_on": null,
-      "percent": 81,
-      "added": "2025-06-09",
-      "last_heard": "2026-11-28"
     },
     {
       "asin": "B0BX4SCV1V",
@@ -1682,8 +1682,8 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "The Captive's War",
-      "seq": "",
+      "series": "Captive's War",
+      "seq": "1.5",
       "genre": "Science Fiction & Fantasy",
       "minutes": 163,
       "released": "2024-10-01",
@@ -5220,8 +5220,8 @@
         "Patricia Kilgarriff",
         "Scott Sowers"
       ],
-      "series": "The Dune Sequence",
-      "seq": "12",
+      "series": "Dune",
+      "seq": "1",
       "genre": "Science Fiction & Fantasy",
       "minutes": 1262,
       "released": "2007-05-29",
@@ -5772,5 +5772,5 @@
       "last_heard": "2022-05-23"
     }
   ],
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }
