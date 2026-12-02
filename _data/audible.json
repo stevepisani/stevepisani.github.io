@@ -19,9 +19,9 @@
       "sample": "https://samples.audible.com/bk/peng/000340/bk_peng_000340_sample.mp3",
       "finished": false,
       "finished_on": null,
-      "percent": 91,
+      "percent": 94,
       "added": "2025-06-09",
-      "last_heard": "2026-11-30"
+      "last_heard": "2026-12-02"
     },
     {
       "asin": "B07HPCM856",
@@ -1705,7 +1705,7 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "Captive's War",
+      "series": "The Captive's War",
       "seq": "1",
       "genre": "Science Fiction & Fantasy",
       "minutes": 894,
@@ -5772,5 +5772,5 @@
       "last_heard": "2022-05-23"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-02"
 }
