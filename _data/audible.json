@@ -670,7 +670,7 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "The Captive's War",
+      "series": "Captive's War",
       "seq": "2",
       "genre": "Science Fiction & Fantasy",
       "minutes": 868,
@@ -1705,7 +1705,7 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "Captive's War",
+      "series": "The Captive's War",
       "seq": "1",
       "genre": "Science Fiction & Fantasy",
       "minutes": 894,
@@ -1987,7 +1987,7 @@
       ],
       "series": null,
       "seq": null,
-      "genre": "Science Fiction & Fantasy",
+      "genre": "Literature & Fiction",
       "minutes": 1306,
       "released": "2022-08-23",
       "cover": "https://m.media-amazon.com/images/I/61tFfGPEybL._SL500_.jpg",
@@ -4813,7 +4813,7 @@
       ],
       "series": null,
       "seq": null,
-      "genre": "Home & Garden",
+      "genre": "Education & Learning",
       "minutes": 357,
       "released": "2017-08-22",
       "cover": "https://m.media-amazon.com/images/I/51d-9rKtbIL._SL500_.jpg",
@@ -4836,7 +4836,7 @@
       ],
       "series": null,
       "seq": null,
-      "genre": "Religion & Spirituality",
+      "genre": "Health & Wellness",
       "minutes": 353,
       "released": "2014-09-09",
       "cover": "https://m.media-amazon.com/images/I/516nwT9bECL._SL500_.jpg",
@@ -5220,9 +5220,9 @@
         "Patricia Kilgarriff",
         "Scott Sowers"
       ],
-      "series": "The Dune Sequence",
-      "seq": "12",
-      "genre": "Science Fiction & Fantasy",
+      "series": "Dune",
+      "seq": "1",
+      "genre": "Literature & Fiction",
       "minutes": 1262,
       "released": "2007-05-29",
       "cover": "https://m.media-amazon.com/images/I/41rrXYM-wHL._SL500_.jpg",
@@ -5772,5 +5772,5 @@
       "last_heard": "2022-05-23"
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
