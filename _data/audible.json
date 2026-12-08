@@ -1,29 +1,6 @@
 {
   "listening": [
     {
-      "asin": "B002UZLEFS",
-      "title": "Alexander Hamilton",
-      "subtitle": null,
-      "authors": [
-        "Ron Chernow"
-      ],
-      "narrators": [
-        "Scott Brick"
-      ],
-      "series": null,
-      "seq": null,
-      "genre": "Biographies & Memoirs",
-      "minutes": 2158,
-      "released": "2004-12-26",
-      "cover": "https://m.media-amazon.com/images/I/41CPS3JoO6L._SL500_.jpg",
-      "sample": "https://samples.audible.com/bk/peng/000340/bk_peng_000340_sample.mp3",
-      "finished": false,
-      "finished_on": null,
-      "percent": 94,
-      "added": "2025-06-09",
-      "last_heard": "2026-12-07"
-    },
-    {
       "asin": "B07HPCM856",
       "title": "The New Father: A Dad's Guide to the First Year (New Father Series)",
       "subtitle": null,
@@ -590,6 +567,29 @@
     }
   ],
   "finished": [
+    {
+      "asin": "B002UZLEFS",
+      "title": "Alexander Hamilton",
+      "subtitle": null,
+      "authors": [
+        "Ron Chernow"
+      ],
+      "narrators": [
+        "Scott Brick"
+      ],
+      "series": null,
+      "seq": null,
+      "genre": "Biographies & Memoirs",
+      "minutes": 2158,
+      "released": "2004-12-26",
+      "cover": "https://m.media-amazon.com/images/I/41CPS3JoO6L._SL500_.jpg",
+      "sample": "https://samples.audible.com/bk/peng/000340/bk_peng_000340_sample.mp3",
+      "finished": true,
+      "finished_on": "2026-12-08",
+      "percent": 100,
+      "added": "2025-06-09",
+      "last_heard": "2026-12-08"
+    },
     {
       "asin": "B0BKR3Y6SP",
       "title": "Wool",
@@ -1682,8 +1682,8 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "Captive's War",
-      "seq": "1.5",
+      "series": "The Captive's War",
+      "seq": "",
       "genre": "Science Fiction & Fantasy",
       "minutes": 163,
       "released": "2024-10-01",
@@ -1705,7 +1705,7 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "Captive's War",
+      "series": "The Captive's War",
       "seq": "1",
       "genre": "Science Fiction & Fantasy",
       "minutes": 894,
@@ -5772,5 +5772,5 @@
       "last_heard": "2022-05-23"
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
