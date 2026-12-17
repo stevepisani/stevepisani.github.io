@@ -585,10 +585,10 @@
       "cover": "https://m.media-amazon.com/images/I/41CPS3JoO6L._SL500_.jpg",
       "sample": "https://samples.audible.com/bk/peng/000340/bk_peng_000340_sample.mp3",
       "finished": true,
-      "finished_on": "2026-12-10",
+      "finished_on": "2026-12-17",
       "percent": 100,
       "added": "2025-06-09",
-      "last_heard": "2026-12-10"
+      "last_heard": "2026-12-17"
     },
     {
       "asin": "B0BKR3Y6SP",
@@ -5220,8 +5220,8 @@
         "Patricia Kilgarriff",
         "Scott Sowers"
       ],
-      "series": "The Dune Sequence",
-      "seq": "12",
+      "series": "Dune",
+      "seq": "1",
       "genre": "Literature & Fiction",
       "minutes": 1262,
       "released": "2007-05-29",
@@ -5772,5 +5772,5 @@
       "last_heard": "2022-05-23"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
