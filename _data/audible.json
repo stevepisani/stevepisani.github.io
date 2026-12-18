@@ -564,6 +564,29 @@
       "percent": 36,
       "added": "2020-08-14",
       "last_heard": "2024-01-12"
+    },
+    {
+      "asin": "B0H8SY9QMX",
+      "title": "The Infinite Extent",
+      "subtitle": "Bobiverse, Book 6",
+      "authors": [
+        "Dennis E. Taylor"
+      ],
+      "narrators": [
+        "Ray Porter"
+      ],
+      "series": "Bobiverse",
+      "seq": "6",
+      "genre": "Science Fiction & Fantasy",
+      "minutes": 502,
+      "released": "2026-09-10",
+      "cover": "https://m.media-amazon.com/images/I/51O1HmGSbEL._SL500_.jpg",
+      "sample": "https://samples.audible.com/or/orig/001917/or_orig_001917_sample.mp3",
+      "finished": false,
+      "finished_on": null,
+      "percent": 6,
+      "added": "2026-12-17",
+      "last_heard": "2026-12-17"
     }
   ],
   "finished": [
@@ -588,7 +611,7 @@
       "finished_on": "2026-12-17",
       "percent": 100,
       "added": "2025-06-09",
-      "last_heard": "2026-12-17"
+      "last_heard": null
     },
     {
       "asin": "B0BKR3Y6SP",
@@ -670,7 +693,7 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "The Captive's War",
+      "series": "Captive's War",
       "seq": "2",
       "genre": "Science Fiction & Fantasy",
       "minutes": 868,
@@ -1682,8 +1705,8 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "The Captive's War",
-      "seq": "",
+      "series": "Captive's War",
+      "seq": "1.5",
       "genre": "Science Fiction & Fantasy",
       "minutes": 163,
       "released": "2024-10-01",
@@ -1705,7 +1728,7 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "Captive's War",
+      "series": "The Captive's War",
       "seq": "1",
       "genre": "Science Fiction & Fantasy",
       "minutes": 894,
@@ -5220,8 +5243,8 @@
         "Patricia Kilgarriff",
         "Scott Sowers"
       ],
-      "series": "Dune",
-      "seq": "1",
+      "series": "The Dune Sequence",
+      "seq": "12",
       "genre": "Literature & Fiction",
       "minutes": 1262,
       "released": "2007-05-29",
@@ -5772,5 +5795,5 @@
       "last_heard": "2022-05-23"
     }
   ],
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }
