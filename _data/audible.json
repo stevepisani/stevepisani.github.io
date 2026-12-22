@@ -376,6 +376,29 @@
       "last_heard": "2022-09-28"
     },
     {
+      "asin": "B0H8SY9QMX",
+      "title": "The Infinite Extent",
+      "subtitle": "Bobiverse, Book 6",
+      "authors": [
+        "Dennis E. Taylor"
+      ],
+      "narrators": [
+        "Ray Porter"
+      ],
+      "series": "Bobiverse",
+      "seq": "6",
+      "genre": "Science Fiction & Fantasy",
+      "minutes": 502,
+      "released": "2026-09-10",
+      "cover": "https://m.media-amazon.com/images/I/51O1HmGSbEL._SL500_.jpg",
+      "sample": "https://samples.audible.com/or/orig/001917/or_orig_001917_sample.mp3",
+      "finished": false,
+      "finished_on": null,
+      "percent": 49,
+      "added": "2026-12-17",
+      "last_heard": "2026-12-22"
+    },
+    {
       "asin": "0062969765",
       "title": "The Cold Start Problem",
       "subtitle": "How to Start and Scale Network Effects",
@@ -564,29 +587,6 @@
       "percent": 36,
       "added": "2020-08-14",
       "last_heard": "2024-01-12"
-    },
-    {
-      "asin": "B0H8SY9QMX",
-      "title": "The Infinite Extent",
-      "subtitle": "Bobiverse, Book 6",
-      "authors": [
-        "Dennis E. Taylor"
-      ],
-      "narrators": [
-        "Ray Porter"
-      ],
-      "series": "Bobiverse",
-      "seq": "6",
-      "genre": "Science Fiction & Fantasy",
-      "minutes": 502,
-      "released": "2026-09-10",
-      "cover": "https://m.media-amazon.com/images/I/51O1HmGSbEL._SL500_.jpg",
-      "sample": "https://samples.audible.com/or/orig/001917/or_orig_001917_sample.mp3",
-      "finished": false,
-      "finished_on": null,
-      "percent": 22,
-      "added": "2026-12-17",
-      "last_heard": "2026-12-21"
     }
   ],
   "finished": [
@@ -1705,8 +1705,8 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "The Captive's War",
-      "seq": "",
+      "series": "Captive's War",
+      "seq": "1.5",
       "genre": "Science Fiction & Fantasy",
       "minutes": 163,
       "released": "2024-10-01",
@@ -5795,5 +5795,5 @@
       "last_heard": "2022-05-23"
     }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 }
