@@ -117,6 +117,29 @@
       "last_heard": "2025-02-03"
     },
     {
+      "asin": "B0H8SY9QMX",
+      "title": "The Infinite Extent",
+      "subtitle": "Bobiverse, Book 6",
+      "authors": [
+        "Dennis E. Taylor"
+      ],
+      "narrators": [
+        "Ray Porter"
+      ],
+      "series": "Bobiverse",
+      "seq": "6",
+      "genre": "Science Fiction & Fantasy",
+      "minutes": 502,
+      "released": "2026-09-10",
+      "cover": "https://m.media-amazon.com/images/I/51O1HmGSbEL._SL500_.jpg",
+      "sample": "https://samples.audible.com/or/orig/001917/or_orig_001917_sample.mp3",
+      "finished": false,
+      "finished_on": null,
+      "percent": 69,
+      "added": "2026-12-17",
+      "last_heard": "2026-12-22"
+    },
+    {
       "asin": "B0C6YK4917",
       "title": "Million Dollar Weekend",
       "subtitle": "The Surprisingly Simple Way to Launch a 7-Figure Business in 48 Hours",
@@ -374,29 +397,6 @@
       "percent": 50,
       "added": "2020-10-05",
       "last_heard": "2022-09-28"
-    },
-    {
-      "asin": "B0H8SY9QMX",
-      "title": "The Infinite Extent",
-      "subtitle": "Bobiverse, Book 6",
-      "authors": [
-        "Dennis E. Taylor"
-      ],
-      "narrators": [
-        "Ray Porter"
-      ],
-      "series": "Bobiverse",
-      "seq": "6",
-      "genre": "Science Fiction & Fantasy",
-      "minutes": 502,
-      "released": "2026-09-10",
-      "cover": "https://m.media-amazon.com/images/I/51O1HmGSbEL._SL500_.jpg",
-      "sample": "https://samples.audible.com/or/orig/001917/or_orig_001917_sample.mp3",
-      "finished": false,
-      "finished_on": null,
-      "percent": 49,
-      "added": "2026-12-17",
-      "last_heard": "2026-12-22"
     },
     {
       "asin": "0062969765",
@@ -1705,8 +1705,8 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "Captive's War",
-      "seq": "1.5",
+      "series": "The Captive's War",
+      "seq": "",
       "genre": "Science Fiction & Fantasy",
       "minutes": 163,
       "released": "2024-10-01",
@@ -5795,5 +5795,5 @@
       "last_heard": "2022-05-23"
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
