@@ -1,6 +1,29 @@
 {
   "listening": [
     {
+      "asin": "B0H8SY9QMX",
+      "title": "The Infinite Extent",
+      "subtitle": "Bobiverse, Book 6",
+      "authors": [
+        "Dennis E. Taylor"
+      ],
+      "narrators": [
+        "Ray Porter"
+      ],
+      "series": "Bobiverse",
+      "seq": "6",
+      "genre": "Science Fiction & Fantasy",
+      "minutes": 502,
+      "released": "2026-09-10",
+      "cover": "https://m.media-amazon.com/images/I/51O1HmGSbEL._SL500_.jpg",
+      "sample": "https://samples.audible.com/or/orig/001917/or_orig_001917_sample.mp3",
+      "finished": false,
+      "finished_on": null,
+      "percent": 90,
+      "added": "2026-12-17",
+      "last_heard": "2026-12-24"
+    },
+    {
       "asin": "B07HPCM856",
       "title": "The New Father: A Dad's Guide to the First Year (New Father Series)",
       "subtitle": null,
@@ -115,29 +138,6 @@
       "percent": 72,
       "added": "2024-08-22",
       "last_heard": "2025-02-03"
-    },
-    {
-      "asin": "B0H8SY9QMX",
-      "title": "The Infinite Extent",
-      "subtitle": "Bobiverse, Book 6",
-      "authors": [
-        "Dennis E. Taylor"
-      ],
-      "narrators": [
-        "Ray Porter"
-      ],
-      "series": "Bobiverse",
-      "seq": "6",
-      "genre": "Science Fiction & Fantasy",
-      "minutes": 502,
-      "released": "2026-09-10",
-      "cover": "https://m.media-amazon.com/images/I/51O1HmGSbEL._SL500_.jpg",
-      "sample": "https://samples.audible.com/or/orig/001917/or_orig_001917_sample.mp3",
-      "finished": false,
-      "finished_on": null,
-      "percent": 69,
-      "added": "2026-12-17",
-      "last_heard": "2026-12-22"
     },
     {
       "asin": "B0C6YK4917",
@@ -693,7 +693,7 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "Captive's War",
+      "series": "The Captive's War",
       "seq": "2",
       "genre": "Science Fiction & Fantasy",
       "minutes": 868,
@@ -3880,7 +3880,8 @@
         "Michael E. Gerber"
       ],
       "narrators": [
-        "Michael E. Gerber"
+        "Michael E. Gerber",
+        "Charles Constant"
       ],
       "series": null,
       "seq": null,
@@ -5795,5 +5796,5 @@
       "last_heard": "2022-05-23"
     }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
