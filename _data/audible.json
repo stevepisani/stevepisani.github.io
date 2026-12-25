@@ -1,29 +1,6 @@
 {
   "listening": [
     {
-      "asin": "B0H8SY9QMX",
-      "title": "The Infinite Extent",
-      "subtitle": "Bobiverse, Book 6",
-      "authors": [
-        "Dennis E. Taylor"
-      ],
-      "narrators": [
-        "Ray Porter"
-      ],
-      "series": "Bobiverse",
-      "seq": "6",
-      "genre": "Science Fiction & Fantasy",
-      "minutes": 502,
-      "released": "2026-09-10",
-      "cover": "https://m.media-amazon.com/images/I/51O1HmGSbEL._SL500_.jpg",
-      "sample": "https://samples.audible.com/or/orig/001917/or_orig_001917_sample.mp3",
-      "finished": false,
-      "finished_on": null,
-      "percent": 90,
-      "added": "2026-12-17",
-      "last_heard": "2026-12-24"
-    },
-    {
       "asin": "B07HPCM856",
       "title": "The New Father: A Dad's Guide to the First Year (New Father Series)",
       "subtitle": null,
@@ -591,6 +568,29 @@
   ],
   "finished": [
     {
+      "asin": "B0H8SY9QMX",
+      "title": "The Infinite Extent",
+      "subtitle": "Bobiverse, Book 6",
+      "authors": [
+        "Dennis E. Taylor"
+      ],
+      "narrators": [
+        "Ray Porter"
+      ],
+      "series": "Bobiverse",
+      "seq": "6",
+      "genre": "Science Fiction & Fantasy",
+      "minutes": 502,
+      "released": "2026-09-10",
+      "cover": "https://m.media-amazon.com/images/I/51O1HmGSbEL._SL500_.jpg",
+      "sample": "https://samples.audible.com/or/orig/001917/or_orig_001917_sample.mp3",
+      "finished": true,
+      "finished_on": "2026-12-24",
+      "percent": 100,
+      "added": "2026-12-17",
+      "last_heard": null
+    },
+    {
       "asin": "B002UZLEFS",
       "title": "Alexander Hamilton",
       "subtitle": null,
@@ -693,7 +693,7 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "The Captive's War",
+      "series": "Captive's War",
       "seq": "2",
       "genre": "Science Fiction & Fantasy",
       "minutes": 868,
@@ -1728,7 +1728,7 @@
       "narrators": [
         "Jefferson Mays"
       ],
-      "series": "Captive's War",
+      "series": "The Captive's War",
       "seq": "1",
       "genre": "Science Fiction & Fantasy",
       "minutes": 894,
@@ -5244,8 +5244,8 @@
         "Patricia Kilgarriff",
         "Scott Sowers"
       ],
-      "series": "Dune",
-      "seq": "1",
+      "series": "The Dune Sequence",
+      "seq": "12",
       "genre": "Literature & Fiction",
       "minutes": 1262,
       "released": "2007-05-29",
@@ -5796,5 +5796,5 @@
       "last_heard": "2022-05-23"
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
